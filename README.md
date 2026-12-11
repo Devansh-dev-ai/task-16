@@ -1,70 +1,32 @@
-# JavaScript Array Operations
+# Student Search Cards
 
-## 📌 Project Description
-This project demonstrates basic array operations using JavaScript. It contains three functions that perform different operations on an array, including finding the maximum number, calculating the sum of all elements, and counting the odd numbers.
+A small browser-based app that displays student records as cards and lets you search for students by name.
 
-## 🚀 Features
+## Features
 
-### 1. Find Maximum Number (`MaxNumber`)
-- Takes an array of numbers as input.
-- Iterates through the array using a `for` loop.
-- Compares each element to find the largest number.
-- Returns the maximum number.
+- Displays student names, marks, classes, and addresses.
+- Filters the cards by name when you click **Search**.
+- Matches names without distinguishing between uppercase and lowercase letters.
+- Uses a responsive CSS Grid layout for the student cards.
 
-### 2. Sum of All Elements (`SumOfNumber`)
-- Uses a predefined array of numbers.
-- Initializes the sum to `0`.
-- Iterates through the array and adds each element.
-- Returns the total sum.
+## Project files
 
-### 3. Count Odd Numbers (`CountOdd`)
-- Takes an array of numbers as input.
-- Checks each element using the modulo (`%`) operator.
-- Counts numbers that are not divisible by 2.
-- Returns the total count of odd numbers.
+```text
+index.html
+style.css
+style.js
+Readme.md
+```
 
-## 💻 Technologies Used
+## Run the app
+
+Open `index.html` in a web browser. No installation or build step is required.
+
+Enter a name or part of a name in the search box, then click **Search** to filter the cards. Clear the search box and click **Search** again to show all students.
+
+## Built with
+
+- HTML
+- CSS
 - JavaScript
-- For Loops
-- Functions
-- Arrow Functions
-- Arrays
-- Conditional Statements
-- Modulo Operator (`%`)
 
-## 📂 Project Structure
-
-```text
-JavaScript-Array-Operations/
-│
-├── index.html
-├── script.js
-└── README.md
-```
-
-## ▶️ Example Input
-
-```javascript
-let arrNum = [4, 8, 2, 11, 6, 7, 10];
-```
-
-## 📤 Expected Output
-
-```text
-Maximum number: 11
-Sum of all elements: 48
-Count of odd numbers: 2
-```
-
-## 🎯 Learning Outcomes
-Through this project, I practiced:
-
-- Working with arrays in JavaScript.
-- Implementing loops to traverse arrays.
-- Using functions to perform specific operations.
-- Understanding arrow functions.
-- Applying conditional statements.
-- Using the modulo operator to identify odd numbers.
-
-## 👨‍💻 Author
-Developed as part of my JavaScript programming practice to improve problem-solving and logical thinking skills.
