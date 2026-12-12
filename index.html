@@ -2,28 +2,32 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Search Cards</title>
+    <title>JavaScript DOM and Event Handling</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <p>Hi, Username</p>
-        <button id = "loginbtn">Login</button>
+        <h2 id="greeting">Hello</h2>
     </header>
-    <hr>
-    <hr>
+    <main>
+        <div class="container">
+            <div class="boxes">
+                <div><button class="subbox" id="red">Red</button></div>
+                <div><button class="subbox" id="blue">Blue</button></div>
+                <div><button class="subbox" id="green">Green</button></div>
+                <div><button class="subbox" id="yellow">Yellow</button></div>
 
+            </div>
+            <div class="forms">
+                <form action="">
+                    <input type="text" id="name" placeholder="Enter your name">
+                </form>
+                <button type="submit" id="greetingbtn">Greet</button>
+            </div>
+        </div>
+    </main>
 
-<search>
-    <input type="text" id="SearchData" placeholder="Type something">
-
-    <button type="button" id="submit">Search</button>
-</search>
-
-<div id="container">
-
-</div>
 
 <script src="script.js"></script>
 </body>
